@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' b:templateVersion='1.0.0' expr:class='data:blog.languageDirection' expr:dir='data:blog.languageDirection' expr:lang='data:blog.localeUnderscoreDelimited' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<b:include name='theme-dark-mode'/>
+<head>
+<b:include name='theme-head'/>
+<b:if cond='!data:view.isLayoutMode'>
+<!-- Theme CSS Style -->
+<b:skin version='1.0.0'><![CDATA[
+
+/* -----------------------------------------------
+Blogger Template Style
+Name     :  Colorify
+License  :  Premium Version
+Version  :  v1.5.0
+Author   :  Templateify
+Paid By  :  https://www.actionzonetutorial.com
+----------------------------------------------- */
+
+/*
+<!-- Variable definitions -->
+<Variable name="keycolor" description="Main Color" type="color" default="#FF3152" value="#000000"/>
+/* CSS continues... */
+
+]]></b:skin>
+</b:if>
+</head>
+<body>
+<!-- Content will be added in redesign branch -->
+</body>
+</html>
